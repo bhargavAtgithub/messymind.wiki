@@ -1,0 +1,1 @@
+To accomplish personal tasks it is important to set reminders, goals, to-do checklists, etc. We also need tools like timers, notes, automation tools, etc. 
