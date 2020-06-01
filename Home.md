@@ -1,6 +1,6 @@
-# messyminds
+# messymind
 
-Welcome to the messyminds wiki!
+Welcome to the messymind wiki!
 
 _**While embracing the messy minds with-in, it is important to stay organized.**_
 
